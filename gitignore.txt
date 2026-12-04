@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Private configuration
+.env
+
+# Dataset - upload only if permitted
+data/
+
+# Trained model - upload separately if large
+models/*.keras
+
+# Temporary Python artifacts
+*.pkl
